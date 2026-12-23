@@ -128,7 +128,7 @@ public class NotifyRecorder extends Recorder
 
         if ( isIntermediateStep || TextUtils.isBlank ( notifyUrl ) || ( ! isSuccessResult )) { return true; }
 
-        listener.getLogger().println( String.format( "Building notify JSON payload" ));
+        listener.getLogger().println( "Building notify JSON payload" );
         String notifyJson = buildNotifyJson( build, build.getEnvironment( listener ));
 
         listener.getLogger().println("Publishing notify JSON payload");
@@ -141,11 +141,10 @@ public class NotifyRecorder extends Recorder
     private String buildNotifyJson( @NonNull final AbstractBuild<?, ?> build,
                                     @NonNull final Map<String,?> env ) throws IOException
     {
-        Map<String,?> binding = new HashMap<String, Object>(){{
-           put( "jenkins", Jenkins.get());
-           put( "build",   notNull( build, "Build instance" ));
-           put( "env",     notNull( env, "Build environment" ));
-        }};
+        Map<String,?> binding = new HashMap<String, Object>( Map.of(
+           "jenkins", Jenkins.get(),
+           "build",   notNull( build, "Build instance" ),
+           "env",     notNull( env, "Build environment" )));
 
         String json     = null;
         String template = templateSource(notifyTemplate);
