@@ -1,4 +1,5 @@
 <?jelly escape-by-default='true'?>
 <div>
+  <img src="${rootURL}/plugin/notify-plugin/icon.png" alt="" width="48" height="48" />
   Plugin to send HTTP notifications upon job completion.
 </div>

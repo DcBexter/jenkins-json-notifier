@@ -1,4 +1,4 @@
-<h1 align="center">Jenkins JSON Notifier</h1>
+<h1 align="center"><img src="assets/logo.png" alt="Jenkins JSON Notifier" width="800"></h1>
 
 <p align="center">
 <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DcBexter/jenkins-json-notifier?label=Version" alt="Version"></a>
