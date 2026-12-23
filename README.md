@@ -38,7 +38,7 @@ For example:
 
 ### Building and installing the plugin
 
-Requires **Jenkins 2.568.3 or newer**, **Java 21 or 25**, and **Maven 3.9.6 or newer**.
+Requires **Jenkins 2.580.3 or newer**, **Java 21 or 25**, and **Maven 3.9.6 or newer**.
 
     mvn -B -ntp clean verify
 
