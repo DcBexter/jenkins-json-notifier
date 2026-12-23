@@ -1,6 +1,10 @@
 Jenkins JSON Notifier
 ====================
 
+[![Build](https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/ci.yml?branch=master&label=Build)](../../actions/workflows/ci.yml)
+[![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/codeql.yml?branch=master&label=Security)](../../actions/workflows/codeql.yml)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
+
 Jenkins plugin sending a POST request after a successful Freestyle build, with a configurable JSON payload. The endpoint must return **HTTP 204**.
 
 The default payload contains the job name, build number, result and URL, plus Git branch and commit SHA when those environment variables exist.
