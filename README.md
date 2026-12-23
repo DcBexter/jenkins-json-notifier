@@ -36,13 +36,21 @@ For example:
       "properties":  ${ json( [ system: System.properties.keySet(), env: env.keySet() ]) }
     }
 
-### Building and installing the plugin
+### Installing the plugin
 
-Requires **Jenkins 2.580.3 or newer**, **Java 21 or 25**, and **Maven 3.9.6 or newer**.
+Requires **Jenkins 2.580.3 or newer** on **Java 21 or 25**.
 
-    mvn -B -ntp clean verify
+Open **Manage Jenkins > Plugins > Advanced settings > Deploy Plugin**, paste this address into **URL**, choose **Deploy** and restart Jenkins:
 
-Upload `target/notify-plugin.hpi` under **Manage Jenkins > Plugins > Advanced settings > Deploy Plugin**, then restart Jenkins. Install the declared dependencies when prompted. The internal plugin ID remains `notify-plugin`, so existing job configuration keeps its identity. Pipeline jobs are not supported.
+    https://github.com/DcBexter/jenkins-json-notifier/releases/latest/download/notify-plugin.hpi
+
+Install the declared dependencies when prompted. The internal plugin ID remains `notify-plugin`, so existing job configuration keeps its identity. Pipeline jobs are not supported.
+
+**Updating:** the same address always delivers the latest version, so repeat the step above. Jenkins does not announce new versions itself, because the plugin is not in the official Jenkins update center. To be notified, choose **Watch > Custom > Releases** on GitHub.
+
+### Building and releasing
+
+With **Maven 3.9.6 or newer**, `mvn -B -ntp clean verify` creates `target/notify-plugin.hpi`. Pushing a tag such as `v1.1` builds, tests and publishes that version.
 
 CI tests the minimum Jenkins version, current LTS and current weekly on Java 21, plus current LTS on Java 25. Renovate dependency updates and Dependabot security updates merge automatically after required checks pass, including major, minor, patch, pin and digest updates. Branch protection requires current-base CI and security checks.
 
