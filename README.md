@@ -1,12 +1,14 @@
-# Jenkins JSON Notifier
+<h1 align="center">Jenkins JSON Notifier</h1>
 
-[![Version](https://img.shields.io/github/v/release/DcBexter/jenkins-json-notifier?label=Version)](../../releases/latest)
-[![Build](https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/ci.yml?branch=master&label=Build)](../../actions/workflows/ci.yml)
-[![Security](https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/codeql.yml?branch=master&label=Security)](../../actions/workflows/codeql.yml)
-[![Downloads](https://img.shields.io/github/downloads/DcBexter/jenkins-json-notifier/total?label=Downloads)](../../releases)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/DcBexter)
+<p align="center">
+<a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DcBexter/jenkins-json-notifier?label=Version" alt="Version"></a>
+<a href="../../actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/ci.yml?branch=master&amp;label=Build" alt="Build"></a>
+<a href="../../actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/DcBexter/jenkins-json-notifier/codeql.yml?branch=master&amp;label=Security" alt="Security"></a>
+<a href="../../releases"><img src="https://img.shields.io/github/downloads/DcBexter/jenkins-json-notifier/total?label=Downloads" alt="Downloads"></a>
+<a href="https://ko-fi.com/DcBexter"><img src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+</p>
 
-**Jenkins plugin that sends a JSON message to an address of your choice after a successful build**
+<p align="center"><b>Jenkins plugin that sends a JSON message to an address of your choice after a successful build</b></p>
 
 ## Install
 
