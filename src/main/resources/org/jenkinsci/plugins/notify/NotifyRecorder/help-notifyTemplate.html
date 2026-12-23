@@ -1,11 +1,13 @@
 <div>
   JSON template to send as POST request payload.
   <p/>
-  It is processed as a <a href="http://groovy.codehaus.org/Groovy+Templates">Groovy template </a> with the following variables available in the scope:
+  It is processed as a <a href="https://docs.groovy-lang.org/latest/html/documentation/template-engines.html">Groovy template </a> with the following variables available in the scope:
   <p/>
-  <li><code><b>jenkins</b></code> - instance of <a href="http://javadoc.jenkins-ci.org/jenkins/model/Jenkins.html"><code>jenkins.model.Jenkins</code></a></li>
-  <li><code><b>build</b></code> - instance of <a href="http://javadoc.jenkins-ci.org/hudson/model/AbstractBuild.html"><code>hudson.model.AbstractBuild</code></a></li>
-  <li><code><b>env</b></code> - instance of <a href="http://javadoc.jenkins-ci.org/hudson/EnvVars.html"><code>hudson.EnvVars</code></a> corresponding to the current build process</li>
+  <ul>
+  <li><code><b>jenkins</b></code> - instance of <a href="https://javadoc.jenkins.io/jenkins/model/Jenkins.html"><code>jenkins.model.Jenkins</code></a></li>
+  <li><code><b>build</b></code> - instance of <a href="https://javadoc.jenkins.io/hudson/model/AbstractBuild.html"><code>hudson.model.AbstractBuild</code></a></li>
+  <li><code><b>env</b></code> - instance of <a href="https://javadoc.jenkins.io/hudson/EnvVars.html"><code>hudson.EnvVars</code></a> corresponding to the current build process</li>
+  </ul>
   <p/>
   In addition, <code><b>json( Object )</b></code> helper function is available, rendering <code>Object</code> provided as JSON.
   <p/>
@@ -20,6 +22,6 @@
   "properties":  ${ json( [ system: System.properties.keySet(), env: env.keySet() ]) }
 }
   </pre>
-  Tip: <a href="http://jsonlint.com/"><b>jsonlint.com</b></a> and <a href="http://requestb.in/"><b>requestb.in</b></a>
+  Tip: <a href="https://jsonlint.com/"><b>jsonlint.com</b></a> and <a href="http://requestb.in/"><b>requestb.in</b></a>
   are great tools to validate and inspect your JSON payloads.
 </div>
