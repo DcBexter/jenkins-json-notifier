@@ -53,4 +53,4 @@ An administrator has to approve your own templates once under **Manage Jenkins �
 
 ---
 
-[Apache 2.0 License](LICENSE) · [Report a problem](../../issues) · [For developers](CONTRIBUTING.md) · Based on [cloudnative/jenkins-notify-plugin](https://github.com/cloudnative/jenkins-notify-plugin)
+[Apache 2.0 License](LICENSE) · [Report a problem](../../issues) · [For developers](CONTRIBUTING.md) · Based on [cloudnative/jenkins-notify-plugin](https://github.com/cloudnative/jenkins-notify-plugin) · [More software](https://dcbexter.github.io/en/)
